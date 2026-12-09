@@ -22,3 +22,4 @@ go build -o notely && ./notely
 
 You do *not* need to set up a database or any interactivity on the webpage yet. Instructions for that will come later in the course!
 Mine's version of Boot.dev's Notely app
+![CI](https://github.com/autistikd/learn-cicd-starter/actions/workflows/ci.yml/badge.svg)
